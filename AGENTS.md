@@ -137,3 +137,5 @@ This repo also ships **`skills/x-to-telegram-mirror/`** — an agent skill that 
 - **Templates only in this repo** (`skills/x-to-telegram-mirror/templates/`). Users do not add GitHub Secrets here. An agent copies templates into **the user's own repo** and guides BYOK setup (X Developer Bearer token, BotFather bot, four GitHub Secrets on **their** repo).
 - Cursor loads the same skill from `.cursor/skills/x-to-telegram-mirror/` (keep in sync with `skills/`).
 - Invoke when a user asks to autoshare X posts to Telegram. Read `skills/x-to-telegram-mirror/SKILL.md` before scaffolding.
+
+Go-to-market notes (not engineering) live in ATLAS.md, GTM.md and LOG.md; coding agents can ignore them.
